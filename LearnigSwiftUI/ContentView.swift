@@ -8,6 +8,7 @@
 import SwiftUI
 import SwiftData
 
+
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var items: [Item]
@@ -33,11 +34,15 @@ struct ContentView: View {
                         Label("Add Item", systemImage: "plus")
                     }
                 }
+                
+                
             }
         } detail: {
             Text("Select an item")
         }
     }
+    
+    
 
     private func addItem() {
         withAnimation {
